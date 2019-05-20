@@ -1,1 +1,1 @@
-# [CLICK HERE](https://stiw3054-a182.github.io/HengOngHuat-Repo/docs/JavaDoc/index-files/index-1.html) to view Javadoc.
+# [CLICK HERE](https://stiw3054-a182.github.io/HengOngHuat-Repo/docs/JavaDoc/index.html) to view Javadoc.
