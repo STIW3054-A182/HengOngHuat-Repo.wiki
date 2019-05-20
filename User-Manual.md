@@ -7,3 +7,4 @@ This is the output of the log file. When user finish executed the program, the l
 ![example log file](https://user-images.githubusercontent.com/47626271/57985537-dbf07800-7a9b-11e9-9774-f2a0fb65cf41.PNG)
 ***
 
+
