@@ -1,2 +1,2 @@
 
-![classDiagram](https://user-images.githubusercontent.com/47626271/57981337-a3837680-7a68-11e9-91fb-dd90e76b470a.png)
+![classDiagram](https://user-images.githubusercontent.com/47626271/58021674-1e6a9100-7b3e-11e9-8191-0ae990a4bcfb.png)
